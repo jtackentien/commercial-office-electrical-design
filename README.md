@@ -5,20 +5,20 @@ A complete electrical power and lighting design for a 1,585 sq ft single-story o
 The design includes lighting and power layouts, connected and demand load calculations, a three-phase rooftop HVAC unit, two panelboards with phase-balanced schedules, conductor and breaker sizing, voltage drop, grounding and bonding, NEC compliance references, technical specifications, and a bill of quantities with a cost estimate.
 
 <p align="center">
-  <img src="images/details/E-201-detail.png" width="90%" alt="Detail of sheet E-201, the power plan">
+  <img src="E-201-detail.png" width="90%" alt="Detail of sheet E-201, the power plan">
 </p>
 
 ## Drawing Set
 
-Drawn and plotted in AutoCAD 2027. Click a sheet to open it full size, or download the [full drawing set (PDF)](drawings/Drawing_Set_A-101_to_E-301.pdf).
+Drawn and plotted in AutoCAD 2027. Click a sheet to open it full size, or download the [full drawing set (PDF)](Drawing_Set_A-101_to_E-301.pdf).
 
 | A-101 Floor Plan | E-101 Lighting Plan | E-201 Power Plan | E-301 Single-Line Diagram |
 |:---:|:---:|:---:|:---:|
-| [<img src="images/sheets/A-101.png" width="200" alt="Sheet A-101 floor plan">](drawings/A-101.pdf) | [<img src="images/sheets/E-101.png" width="200" alt="Sheet E-101 lighting plan">](drawings/E-101.pdf) | [<img src="images/sheets/E-201.png" width="200" alt="Sheet E-201 power plan">](drawings/E-201.pdf) | [<img src="images/sheets/E-301.png" width="200" alt="Sheet E-301 single-line diagram and panel schedules">](drawings/E-301.pdf) |
+| [<img src="A-101.png" width="200" alt="Sheet A-101 floor plan">](A-101.pdf) | [<img src="E-101.png" width="200" alt="Sheet E-101 lighting plan">](E-101.pdf) | [<img src="E-201.png" width="200" alt="Sheet E-201 power plan">](E-201.pdf) | [<img src="E-301.png" width="200" alt="Sheet E-301 single-line diagram and panel schedules">](E-301.pdf) |
 | Room layout, furniture, NEC 110.26 working space | 32 LED fixtures, switching, exit and emergency lighting | Receptacles, dedicated outlets, labeled homeruns, RTU-1 | Service to branch circuits, plus MDP and LP-1 schedules |
 
 <p align="center">
-  <img src="images/details/E-301-detail.png" width="90%" alt="Detail of the E-301 single-line diagram">
+  <img src="E-301-detail.png" width="90%" alt="Detail of the E-301 single-line diagram">
 </p>
 
 ## Design at a Glance
@@ -47,43 +47,39 @@ Drawn and plotted in AutoCAD 2027. Click a sheet to open it full size, or downlo
 - **Demand load higher than connected load.** The building is too small for receptacle demand factors and heats with gas. The efficient LEDs fall below the NEC's 1.3 VA/sq ft lighting minimum, so the code's adders outweigh any discounts.
 
 <p align="center">
-  <img src="images/slides/connected-vs-demand.png" width="80%" alt="Waterfall chart from connected load to demand load">
+  <img src="connected-vs-demand.png" width="80%" alt="Waterfall chart from connected load to demand load">
 </p>
 
 ## Calculations
 
-Every number traces back to a calculation. The [design workbook](calculations/PC_Design_Workbook.xlsx) has 16 sheets of live formulas: lighting (lumen method), receptacles, load calculation, panel schedules, conductors and breakers, voltage drop, conduit fill, grounding, an NEC checklist, and the BOQ. Key calculations were also worked by hand ([hand calculations, PDF](calculations/Hand_Calculations.pdf)).
+Every number traces back to a calculation. The [design workbook](PC_Design_Workbook.xlsx) has 16 sheets of live formulas: lighting (lumen method), receptacles, load calculation, panel schedules, conductors and breakers, voltage drop, conduit fill, grounding, an NEC checklist, and the BOQ. Key calculations were also worked by hand ([hand calculations, PDF](Hand_Calculations.pdf)).
 
 | RTU-1 sizing by hand | R7 voltage drop and upsize |
 |:---:|:---:|
-| <img src="images/slides/rtu-hand-calc.png" width="420" alt="Slide with the hand calculation of RTU-1 MCA, MOCP and wire size"> | <img src="images/slides/r7-voltage-drop.png" width="420" alt="Slide with the hand calculation of R7 voltage drop"> |
+| <img src="rtu-hand-calc.png" width="420" alt="Slide with the hand calculation of RTU-1 MCA, MOCP and wire size"> | <img src="r7-voltage-drop.png" width="420" alt="Slide with the hand calculation of R7 voltage drop"> |
 
 ## Presentation
 
-Presented to the class on December 8, 2026. It included a live audience exercise sizing the rooftop unit from its nameplate, and field input from a working electrician on what engineers forget about installation and maintenance. [Slides (PDF)](presentation/Commercial_Office_Electrical_Design.pdf) · [PowerPoint](presentation/Commercial_Office_Electrical_Design.pptx)
+Presented to the class on December 8, 2026. It included a live audience exercise sizing the rooftop unit from its nameplate, and field input from a working electrician on what engineers forget about installation and maintenance. [Slides (PDF)](Commercial_Office_Electrical_Design.pdf) · [PowerPoint](Commercial_Office_Electrical_Design.pptx)
 
 | | |
 |:---:|:---:|
-| <img src="images/slides/title.png" width="420" alt="Title slide"> | <img src="images/slides/power-plan.png" width="420" alt="Power plan slide"> |
-| <img src="images/slides/single-line.png" width="420" alt="Single-line diagram slide"> | <img src="images/slides/future-capacity.png" width="420" alt="Future capacity slide"> |
+| <img src="title.png" width="420" alt="Title slide"> | <img src="power-plan.png" width="420" alt="Power plan slide"> |
+| <img src="single-line.png" width="420" alt="Single-line diagram slide"> | <img src="future-capacity.png" width="420" alt="Future capacity slide"> |
 
 ## Repository Contents
 
-```
-├── drawings/
-│   ├── Drawing_Set_A-101_to_E-301.pdf   full plotted set
-│   ├── A-101.pdf  E-101.pdf  E-201.pdf  E-301.pdf
-│   └── PC_All_Sheets.dwg / .dxf          AutoCAD source
-├── calculations/
-│   ├── PC_Design_Workbook.xlsx           all calculations, schedules and BOQ
-│   └── Hand_Calculations.pdf             hand-worked feeder, RTU and voltage drop calcs
-├── report/
-│   ├── Final_Report.pdf                  full design report (16 sections)
-│   └── Technical_Specifications.pdf/.docx  CSI Division 26 short-form specs
-├── presentation/
-│   └── Commercial_Office_Electrical_Design.pdf/.pptx
-└── images/                               pictures used in this README
-```
+| File | What it is |
+|---|---|
+| [Drawing_Set_A-101_to_E-301.pdf](Drawing_Set_A-101_to_E-301.pdf) | Full plotted drawing set |
+| [A-101.pdf](A-101.pdf) · [E-101.pdf](E-101.pdf) · [E-201.pdf](E-201.pdf) · [E-301.pdf](E-301.pdf) | Individual sheets |
+| PC_All_Sheets.dwg / PC_All_Sheets.dxf | AutoCAD source drawings |
+| [PC_Design_Workbook.xlsx](PC_Design_Workbook.xlsx) | All calculations, panel schedules and BOQ |
+| [Hand_Calculations.pdf](Hand_Calculations.pdf) | Hand-worked feeder, RTU and voltage drop calculations |
+| [Final_Report.pdf](Final_Report.pdf) | Full design report (16 sections) |
+| [Technical_Specifications.pdf](Technical_Specifications.pdf) | CSI Division 26 short-form specifications (.docx also included) |
+| [Commercial_Office_Electrical_Design.pdf](Commercial_Office_Electrical_Design.pdf) | Presentation slides (.pptx also included) |
+| *.png | Pictures used in this README |
 
 ## Tools and Standards
 
