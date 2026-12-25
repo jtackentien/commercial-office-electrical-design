@@ -77,7 +77,6 @@ Presented to the class on December 8, 2026. It included a live audience exercise
 | [PC_Design_Workbook.xlsx](PC_Design_Workbook.xlsx) | All calculations, panel schedules and BOQ |
 | [Hand_Calculations.pdf](Hand_Calculations.pdf) | Hand-worked feeder, RTU and voltage drop calculations |
 | [Final_Report.pdf](Final_Report.pdf) | Full design report (16 sections) |
-| [Technical_Specifications.pdf](Technical_Specifications.pdf) | CSI Division 26 short-form specifications (.docx also included) |
 | [Commercial_Office_Electrical_Design.pdf](Commercial_Office_Electrical_Design.pdf) | Presentation slides (.pptx also included) |
 | *.png | Pictures used in this README |
 
